@@ -399,6 +399,9 @@ curl 'http://192.168.0.1/tools_fw_rlt.php?ACTION=langupdate' -F 'sealpac=@GORTN1
 ```
 And what is the langpack file format? It is MD5 based hash table. When ```i18n("Sample text")``` is called in embedded PHP, it searches for MD5 checksum of ```"Sample text"``` in ```/var/sealpac/sealpac.slp```
 
+The binary structure of langpack is quite clearly visible in binwalk's hexdiff - some regular differing offsets indicating null seperated strings and same 16 byte hashes that turned out to be MD5 hashes:
+[[img_pub/langdiff.jpg|alt=Screenshot of hexdump diff from binwalk]]
+
 You can use my script ```langpack.py``` to create langpack file from tab separated translation rows in text file
 ```
 ./langpack.py <translations.txt> <outlangpack.lng> [langcode]
