@@ -98,7 +98,7 @@ configuration to 0 only changes default site in web configuration
 and doesn't prevent from using any of the Easy Setup features.
 
 ## Serial console
-Having opened the device before, I've noticed, that the board is quite
+Having opened the device before, I've noticed that the board is quite
 generic (possibly used for other device models) - there are unused slots
 for USB, diodes etc. The presence of serial port is quite common in embedded devices.
 Finding it here was quite straightforward (a great guide about identifying serial ports
@@ -433,7 +433,7 @@ and https://github.com/ReFirmLabs/binwalk/issues/232)
 I've only implemented replacing files contents, so I didn't changed the (by the way quite simple) directory file structure.
 
 After first rebuild of firmware and successful upload, the system was crashing at every boot (MIPS ```Except 4: AdEL```).
-I overlooked, that all the file contents have to be aligned to 32 bytes blocks. Fortunately there is a http server based firmware recovery utility
+I overlooked that all the file contents have to be aligned to 32 bytes blocks. Fortunately there is a http server based firmware recovery utility
 in bootloader and I managed to reprogram the device with aligned rootfs.
 
 
