@@ -389,7 +389,7 @@ curl 'http://192.168.0.1/getcfg.php' --data 'SERVICES=../../upnpdevdesc/WFADevic
 ## Langpack vulnerable
 
 Other unauthenticated activity is langpack installation. You may think why it is security flaw.
-At least it is useful for some social engineering - translate "Enable Remote Management" into something creative :-).
+At least it is useful for some social engineering - translate "Enable Remote Management" into something creative :wink:.
 
 But there is also more effective way to take advantage of that - XSS.
 The langpack is stored gzipped on separate flash langpack block, so the XSS can be quite permanent and endure even a firmware update.
